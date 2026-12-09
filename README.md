@@ -1,2 +1,39 @@
-# Cabinator
- Robotics & Engineering IV project done during my senior year of High School
+<h1 align="center">Cabinator</h1>
+
+<p align="center">
+  <a href="https://isocpp.org/"><img src="https://img.shields.io/badge/language-C%2B%2B-00599C" alt="C++" /></a>
+  <a href="https://www.arduino.cc/"><img src="https://img.shields.io/badge/platform-Arduino-00878F" alt="Arduino" /></a>
+</p>
+
+Robotics & Engineering IV project done during my senior year of High School: an Arduino sketch driving two continuous-rotation servos from joystick and sensor inputs.
+
+**Repository:** [github.com/ArcKnight01/cabinatorFinal](https://github.com/ArcKnight01/cabinatorFinal)
+
+## Installation
+
+
+```bash
+git clone https://github.com/ArcKnight01/cabinatorFinal.git
+```
+- [Arduino IDE](https://www.arduino.cc/en/software)
+
+## Build
+
+Open the main `.ino` sketch in the Arduino IDE (the other `.ino` files in the folder load as tabs), then **Verify** and **Upload** to the board.
+
+## File Structure
+
+```text
+cabinatorFinal/
+├── .gitattributes
+├── cabinatorFinal.ino
+└── README.md
+```
+
+## Key Files
+
+- [`cabinatorFinal.ino`](cabinatorFinal.ino): Arduino sketch file.
+
+## Authors and Contributors
+
+- [ArcKnight01](https://github.com/ArcKnight01): Repository owner.
