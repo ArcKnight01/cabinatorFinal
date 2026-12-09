@@ -5,17 +5,17 @@
   <a href="https://www.arduino.cc/"><img src="https://img.shields.io/badge/platform-Arduino-00878F" alt="Arduino" /></a>
 </p>
 
-Robotics & Engineering IV project done during my senior year of High School: an Arduino sketch driving two continuous-rotation servos from joystick and sensor inputs.
+Robotics & Engineering IV project done during my senior year of High School: an Arduino-based robot (Arduino MEGA, FRC steel and aluminium parts, four FRC motors, two FRC motor controllers) whose Arduino sketch drives two continuous-rotation servos from joystick and sensor inputs.
 
 **Repository:** [github.com/ArcKnight01/cabinatorFinal](https://github.com/ArcKnight01/cabinatorFinal)
 
 ## Installation
 
+- [Arduino IDE](https://www.arduino.cc/en/software)
 
 ```bash
 git clone https://github.com/ArcKnight01/cabinatorFinal.git
 ```
-- [Arduino IDE](https://www.arduino.cc/en/software)
 
 ## Build
 
@@ -37,3 +37,7 @@ cabinatorFinal/
 ## Authors and Contributors
 
 - [ArcKnight01](https://github.com/ArcKnight01): Repository owner.
+
+## Notes
+
+- The project photos were lost, but the Arduino code is here.
